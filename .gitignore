@@ -1,0 +1,9 @@
+Plant3dIsoDimAlign/bin/
+Plant3dIsoDimAlign/obj/
+.vs/
+*.pdb
+*.bak
+*.dwl
+*.dwl2
+*.tmp
+*.user

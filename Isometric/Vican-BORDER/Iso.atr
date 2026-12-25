@@ -1,0 +1,14 @@
+﻿ATTRIBUTES
+Attribute1 P3dLineGroup.Tag
+Attribute2 P3dLineGroup.Service
+
+BOM-ATTRIBUTES
+EngineeringItems.PressureClass
+EngineeringItems.Schedule
+EngineeringItems.Material
+Elbow.PathAngle
+Elbow.CutbackAngle
+Support.Comment
+PipeRunComponent.SHT_NO
+Valve.Code
+Valve.Number

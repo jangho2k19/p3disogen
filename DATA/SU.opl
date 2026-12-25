@@ -1,0 +1,145 @@
+Switch   Switch                 Switch
+Number   Setting                Purpose
+------   -------                -------
+
+1       0                    ! Plot File Length control
+2       300000000            ! Cut Piece Numbering / List Type
+3       0                    ! Drawing Trim Marks
+4       32                   ! Character Size on isometric picture
+5       1111100              ! End Co-ordinate suppression
+6       10                   ! Date Format control
+7       101                  ! Drawing control (Number of drawings)
+8       30                   ! Dimension Standout Distance control
+9       100                  ! Type of Dimensions on isometric
+10      25                   ! Drawing Margin - Left
+11      0                    ! Drawing Margin - Right
+12      30                   ! Drawing Margin - Top
+13      0                    ! Drawing Margin - Bottom
+14      3                    ! Drawing Size control (Standard Sizes)
+15      0                    ! Drawing Height       (Non-standard Size)
+16      0                    ! Drawing Width        (Non-standard Size)
+17      1                    ! Flow Arrow control - Inline components
+18      1                    ! Drawing Frame On / Off control
+19      11                   ! Falling Line indication control
+20      0                    ! Falling Line cut-off control
+21      0                    ! Isometric Type control
+22      150                  ! Loose Flange / FFW additional Pipe allowance
+23      200                  ! Plotted Material List control
+24      0                    ! Material List type / Length Units control
+25      21                   ! Material List / Title Block position control
+26      10                   ! Item Description control
+27      16                   ! Material List Text Size control
+28      16                   ! Number of characters in Item Code
+29      0                    ! Material List Line Spacing
+30      0                    ! Material List Overflow control
+31      1                    ! Isometric Output File content control
+32      0                    ! Plot Scale control
+33      1                    ! Revision / Detail update control
+34      50                   ! Picture Scale control
+35      110027               ! Reserved Area control - 110027
+36      0                    ! Stacking Arrangement in Plot File
+37      0                    ! Plot File orientation
+38      0                    ! Isometric Split control
+39      10012                ! Spool Number allocation control
+40      0                    ! Pipe Support information control
+41      1200200              ! Dimensional Units on isometric
+42      0                    ! Isometric View Point control
+43      0                    ! Wastage Factor - Area 1
+44      0                    ! Wastage Factor - Area 2
+45      0                    ! Wastage Factor - Area 3
+46      0                    ! Wastage Factor - Area 4
+47      0                    ! Wastage Factor - Area 5
+48      0                    ! Wastage Factor - Area 6
+49      0                    ! Wastage Factor - Area 7
+50      0                    ! Wastage Factor - Area 8
+51      0                    ! Wastage Factor - Area 9
+52      0                    ! Equipment Trim isometric control
+53      2000                 ! Weld Number control
+54      4                    ! Weld Indication control
+55      0                    ! Program Running Messages
+56      0                    ! Not to be used by User
+57      0                    ! Not to be used by User
+58      0                    ! Clear Screen control
+59      0                    ! Instrument Identification control
+60      0                    ! Component Tag output control
+61      1                    ! Insulation indication control
+62      1                    ! Tracing indication control
+63      0                    ! Printed output length control
+64      2                    ! Pipe Support information on isometric
+65      1                    ! Bolting units in Material Control file
+66      1000                 ! Co-ordinate output control
+67      1                    ! 3D Skew output control
+68      1                    ! Zero Length Bend depiction control
+69      15                   ! Terminal Type
+70      0                    ! Skew Box suppression control
+71      4004                 ! Output File type
+72      0                    ! Un-used
+73      0                    ! Part Number Box style control
+74      0                    ! Parts List Accumulation control
+75      0                    ! Weld Number Box style control
+76      200                  ! Material Part Number Enclosure Shape
+77      1001                 ! Weld Numbers at Slip on Flanges and RPADs
+78      0                    ! Support Weld Number Prefix and Enclosures
+79      0                    ! Site Assembly Identification
+80      1110                 ! Valve Centr Line dimensioning control
+81      5900000              ! Valve / Branch dimensioning control
+82      0                    ! Centre of Gravity / weight Output
+83      0                    ! Un-used
+84      0                    ! Un-used
+85      0                    ! Un-used
+86      0                    ! Un-used
+87      0                    ! Un-used
+88      0                    ! Un-used
+89      0                    ! Un-used
+90      0                    ! Compipe output control
+91      0                    ! Compipe output control
+92      0                    ! Detail Sketch Units control
+93      0                    ! Un-used 
+94      0                    ! Un-used
+95      18                   ! Plotted Leg Length for Tees,Elbows
+96      0                    ! Un-used
+97      0                    ! Overall Skew output control
+98      0                    ! Un-used
+99      3                    ! Skew Style and Dimensioning control
+100     0                    ! Skew Dimension Standout distance
+101     2515                 ! Skew Hatch Spacing control
+102     152525               ! Skew Hatch Gap control
+103     0                    ! Un-used
+104     0                    ! Un-used
+105     0                    ! Un-used
+106     0                    ! Un-used
+107     0                    ! Un-used
+108     0                    ! Split Point in Tube control
+109     0                    ! Repeatability control
+110     0                    ! Ghost Gap size control
+111     1                    ! Dotted Nozzle indication control
+112     15                   ! Flow Arrows on Pipeline control
+113     0                    ! Special output in M/C file
+114     1                    ! Specification Break indication control
+115     100                  ! Offset Angle Tolerance
+116     200                  ! Dimension Offset Tolerance
+117     0                    ! Dimension Round-off control
+118     210                  ! Overall Dimension control
+119     0                    ! Vertical Elevation output control
+120     75                   ! Scale of Tapped Branch
+121     1                    ! Tapped Branch dimension control
+122     0                    ! Tapped Branch Co-ordinate output control
+123     605                  ! Instrument Balloon size control
+124     0                    ! Flange Rotation Angle output control
+125     0                    ! Un-used
+126     0                    ! Un-used
+127     0                    ! Isogen Version and Run Date on Isometric
+128     0                    ! Fabrication Friendly Isometrics
+129     0                    ! Interactive Edition (Spoolgen)
+130     0                    ! Un-used
+131     0                    ! Un-used
+132     0                    ! Un-used
+133     0                    ! Un-used
+134     0                    ! Un-used
+135     0                    ! Un-used
+136     0                    ! Un-used
+137     0                    ! Un-used
+138     0                    ! DGN ASCII Characters
+139     0                    ! Un-used
+140     0                    ! Un-used
+

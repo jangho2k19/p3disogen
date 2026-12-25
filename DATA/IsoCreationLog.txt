@@ -1,0 +1,18 @@
+Iso Creation start time : 12/6/2026 23:02:25
+Iso Creation finish time: 12/6/2026 23:02:35
+Duration                : 00:00:10
+Output folder           : C:\acad_temp\P3D\Drawings
+-------------------------------------------------------------------------------
+1 Isometric(s) successfully created with no error conditions:
+    F:\PLANT 3D\FH_NEW\Isometric\Vican\PCFs\UserDefinedLine.pcf
+-------------------------------------------------------------------------------
+INFO    - Loading input: 'F:\PLANT 3D\FH_NEW\Isometric\Vican\PCFs\UserDefinedLine.pcf'
+INFO    - Loaded '1' model(s).
+INFO    - Processing: 'UserDefinedLine'.
+WARNING - No break points have been specified.
+INFO    - Model-split has been skipped.
+WARNING - Invalid filter expression: 'Type <> 'FLOW-ARROW' AND Type <> 'BOLT' AND Type NOT LIKE '*Weld' AND Type <>'support AND Type <>'MESSAGE''.
+WARNING - Invalid filter expression: 'Type <> 'FLOW-ARROW' AND Type <> 'BOLT' AND Type NOT LIKE '*Weld' AND Type <>'support AND Type <>'MESSAGE''.
+WARNING - Renamed output file from 'UserDefinedLine.dwg' to 'UserDefinedLine (8).dwg'.
+INFO    - Generated drawing: 'C:\acad_temp\P3D\Drawings\UserDefinedLine (8).dwg'.
+-------------------------------------------------------------------------------
