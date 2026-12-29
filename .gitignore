@@ -7,3 +7,5 @@ Plant3dIsoDimAlign/obj/
 *.dwl2
 *.tmp
 *.user
+scripts/p3d_to_ap_gui.json
+AUTOPLANT/
