@@ -1770,7 +1770,7 @@
           <ComponentScheme Name="WeldNumberShop" AnnotationStyle="Circle" Format="{0}" Enabled="false" Tag="XX" Alignment="FlatHorizontal" LeaderStyle="AlwaysNonArrowed" Filter="WeldShopItem" Fields="WeldNumber" />
           <ComponentScheme Name="WeldNumberField" AnnotationStyle="Circle" Format="{0}" Enabled="false" Tag="XX" Alignment="FlatHorizontal" LeaderStyle="AlwaysNonArrowed" Filter="WeldFieldItem" Fields="WeldNumber" />
           <!-- PipeRunComponent DataSolver generated property schemes(end) -->
-          <ComponentScheme Name="Tag" AnnotationStyle="WipeCircle" Enabled="true" Grouping="true" Tag="XX" Alignment="FlatHorizontal" LeaderStyle="Always" Filter="Valve" Fields="TAG" />
+          <ComponentScheme Name="Tag" AnnotationStyle="WipeCircle" Format="{0}\P{1}" Enabled="true" Grouping="true" Tag="XX" Alignment="FlatHorizontal" LeaderStyle="Always" Filter="Valve" Fields="Code Number" />
           <ComponentScheme Name="InstrumentTag" AnnotationStyle="WipeCircle" Format="{0}\P{1}" Tag="XX" Alignment="FlatHorizontal" LeaderStyle="Always" Filter="Instrument" Fields="Code Number" />
           <ComponentScheme Name="TapConnection" AnnotationStyle="Standard" Enabled="false" Alignment="FlatHorizontal" LeaderStyle="Always" Filter="TapConnection" Fields="CO-ORDS" />
           <ComponentScheme Name="BendRadius" AnnotationStyle="Standard" Format="Bend Radius {0}" Enabled="true" Alignment="FlatHorizontal" LeaderStyle="Always" Filter="Bend" Fields="BEND-RADIUS" />
@@ -3598,10 +3598,10 @@
           </DimensionType>
         </DimensionTypes>
       </Dimensions>
-      <Annotations Enabled="true" ShowAllPortSizes="false">
+      <Annotations Enabled="true" MTextWidthLimit="60" ShowAllPortSizes="false">
         <!-- Enable only end-connection or end-position annotations -->
         <AnnotationSchemes>
-          <EndConnectionScheme Name="EndConnectionsEquipment" AnnotationStyle="Standard" Format="CONN. TO\P{0}\P{1}" LeaderStyle="AlwaysCorner" DefaultsOverride="true" Filter="EndConnectionsEquipment" Fields="CONNECTION-REFERENCE CO-ORDS" />
+          <EndConnectionScheme Name="EndConnectionsEquipment" AnnotationStyle="Standard" Format="CONN. TO\PNOZZ: {0}\P{1}" LeaderStyle="AlwaysCorner" DefaultsOverride="true" Filter="EndConnectionsEquipment" Fields="CONNECTION-REFERENCE CO-ORDS" />
           <EndConnectionScheme Name="EndConnectionsPipe" AnnotationStyle="Standard" Format="CONT. ON\P{0}\P{1}" LeaderStyle="AlwaysCorner" DefaultsOverride="true" Filter="EndConnectionsPipe" Fields="PIPELINE-REFERENCE CO-ORDS" />
           <EndConnectionScheme Name="EndConnectionsOpen" AnnotationStyle="Standard" Format="OPEN END\P{0}" LeaderStyle="AlwaysCorner" Filter="EndConnectonsOpen" Fields="CO-ORDS" />
           <EndConnectionScheme Name="EndConnectionsClose" AnnotationStyle="Standard" Format="CLOSED\P{0}" Enabled="false" LeaderStyle="AlwaysCorner" Filter="EndConnectionsClosed" Fields="CO-ORDS" />

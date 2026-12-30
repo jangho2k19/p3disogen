@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PnPClientIsoSettings xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <IsoStyleName>Vican-BORDER</IsoStyleName>
+  <StyleFilesDirectory>\</StyleFilesDirectory>
+  <ProdOutputDirectory>\ProdIsos\</ProdOutputDirectory>
+  <QuickOutputDirectory>C:\acad_temp\P3D\</QuickOutputDirectory>
+  <PCFsOutputDirectory>\PCFs</PCFsOutputDirectory>
+  <CustomExistingStatus />
+  <UseFourDigitYearFormat>false</UseFourDigitYearFormat>
+  <DisplaySupport>true</DisplaySupport>
+  <CutList>false</CutList>
+  <ConnectionsTexts>
+    <ConnectionText>
+      <ShowCoordsName>Vents</ShowCoordsName>
+      <PropertyFields />
+      <Format />
+    </ConnectionText>
+    <ConnectionText>
+      <ShowCoordsName>IsoSheetTo</ShowCoordsName>
+      <PropertyFields />
+      <Format />
+    </ConnectionText>
+    <ConnectionText>
+      <ShowCoordsName>ConnectedEquimentNozzles</ShowCoordsName>
+      <PropertyFields>
+        <string>Nozzle.Tag</string>
+      </PropertyFields>
+      <Format>{0}</Format>
+    </ConnectionText>
+    <ConnectionText>
+      <ShowCoordsName>IsoSheetFrom</ShowCoordsName>
+      <PropertyFields />
+      <Format />
+    </ConnectionText>
+    <ConnectionText>
+      <ShowCoordsName>ContinuationOnPipeLines</ShowCoordsName>
+      <PropertyFields />
+      <Format />
+    </ConnectionText>
+  </ConnectionsTexts>
+  <DateFormat>eAmericanFormat</DateFormat>
+  <IsoSamplePcfPath>..\Live Preview\Sample PCF\SampleIsoPreview.pcf</IsoSamplePcfPath>
+  <IsoPath name="LDSFILE" />
+  <IsoPath name="LDTFile" path="C:\Users\tuct\Desktop\ISO\LDT.xls" />
+  <IsoLDTable use="true" worksheet="Pipe Run Component" headerRow="1" lineColumn="Line Number Tag" />
+  <IsoLDS use="false" />
+  <IsoCutbackElbows UseSeparateLine="false" Format="Suffix" Description="" />
+  <IsoFixedLengthPipes UseSeparateLineForCustomPipe="true" CustomPipeFormat="Suffix" CustomPipeDescription=" - CUT TO &lt;cutlength&gt;" />
+  <IsoBOMColumns UseSingleSCHColumn="true" />
+  <IsoBOMDescriptions DescriptionType="Family" />
+</PnPClientIsoSettings>

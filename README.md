@@ -12,6 +12,7 @@ AutoCAD Plant 3D 2024 isometric drawing customization, post-processing plugin, a
   - Exact `15 mm` overall / `6 mm` string dimension row alignment
   - Upright (`0°` oblique) dimension text
   - MLeader stub-vertex arrowhead fix
+  - Elbow elevation stacking directly under the elbow item label (`[N]` / `EL +...`) with a single shared leader
 - **`Isometric/`** — Customized Plant 3D `Vican-BORDER` Iso style (`IsoConfig.xml`, `Iso.atr`, `Iso.dwt`, `IsoSymbolStyles.dwg`, `IsoSkeyAcadBlockMap.xml`).
 - **`scripts/`** — Standalone AutoLISP post-processor (`AlignIsoDims.lsp`) and batch runner (`Run-AlignIsoDims.ps1` / `Run-AlignIsoDims.bat`).
 - **`DATA/`** — Line number parsing lists (`codes.txt`, `specs.txt`, `insulations.txt`, `linenumber samples.txt`) and reference AutoPLANT `SU.opl`.

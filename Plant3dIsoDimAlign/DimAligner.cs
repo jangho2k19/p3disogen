@@ -47,6 +47,7 @@ namespace Plant3dIsoDimAlign
             var movedIds = new HashSet<ObjectId>();
             bool resetTextOblique = false;
             int fixedLeaders = 0;
+            int stackedElbowElevs = 0;
             int updatedSpools = 0;
 
             using (Transaction tr = db.TransactionManager.StartTransaction())
@@ -55,6 +56,7 @@ namespace Plant3dIsoDimAlign
                 var bt = (BlockTable)tr.GetObject(db.BlockTableId, OpenMode.ForRead);
                 var ms = (BlockTableRecord)tr.GetObject(bt[BlockTableRecord.ModelSpace], OpenMode.ForRead);
                 fixedLeaders = FixShortMLeaderStubs(ms, tr);
+                stackedElbowElevs = ElbowElevationStacker.StackElbowElevations(ms, tr);
                 if (!string.IsNullOrWhiteSpace(drawingStem))
                 {
                     updatedSpools = ReplaceSpoolPlaceholders(bt, tr, drawingStem);
@@ -192,7 +194,7 @@ namespace Plant3dIsoDimAlign
                 tr.Commit();
             }
 
-            return movedIds.Count + addedOletDims + fixedLeaders + updatedSpools + (resetTextOblique ? 1 : 0);
+            return movedIds.Count + addedOletDims + fixedLeaders + stackedElbowElevs + updatedSpools + (resetTextOblique ? 1 : 0);
         }
 
         private static int ReplaceSpoolPlaceholders(BlockTable bt, Transaction tr, string drawingStem)
